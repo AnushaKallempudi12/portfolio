@@ -61,6 +61,7 @@ export default function Home(){
       <a href="/portfolio/artifacts/ml-vs-dl/" onClick={close}>Machine Learning vs. Deep Learning <ArrowUpRight size={13}/></a>
       <a href="/portfolio/artifacts/ai-training-interaction/" onClick={close}>AI Training Interaction <ArrowUpRight size={13}/></a>
       <a href="/portfolio/artifacts/responsible-ai/" onClick={close}>Data Challenge Scenarios <ArrowUpRight size={13}/></a>
+      <a href="/portfolio/artifacts/clinical-ml-evaluation/" onClick={close}>Clinical ML Evaluation <ArrowUpRight size={13}/></a>
      </div>}
     </div>
     <a href="#contact" onClick={close}>Contact</a>

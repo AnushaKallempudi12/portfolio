@@ -93,7 +93,7 @@ export default function Home(){
      <article className="positioning-card">
       <div className="positioning-kicker">03 / Target Audience</div>
       <h3>Who this portfolio is for.</h3>
-      <p>This portfolio is intended for recruiters, hiring managers, and technical teams exploring early-career software engineering, data, and AI/ML talent, as well as educators and peers interested in applied learning. It brings together my professional experience, technical toolkit, and four academic artifacts so visitors can understand how I approach problems, choose tools, and connect technical work to practical value.</p>
+      <p>This portfolio is intended for recruiters, hiring managers, and technical teams exploring early-career software engineering, data, and AI/ML talent, as well as educators and peers interested in applied learning. It brings together my professional experience, technical toolkit, and five academic artifacts so visitors can understand how I approach problems, choose tools, and connect technical work to practical value.</p>
      </article>
     </div>
    </div>
@@ -141,6 +141,12 @@ export default function Home(){
      <div className="artifact-meta"><span>ARTIFACT 04</span><span>RESPONSIBLE AI · DATA CHALLENGES</span></div>
      <h3>Data Challenge Scenarios</h3><p>A scenario-based exploration of data quality, fairness, privacy, and safeguards that support more dependable machine-learning systems.</p>
      <a className="artifact-link" href="https://anushakallempudi12.github.io/portfolio/artifacts/responsible-ai/">Explore Artifact 4 <ArrowUpRight size={14}/></a>
+    </article>
+    <article className="artifact-card reveal" id="artifact-clinical-ml"><a className="artifact-card-hitarea" href="/portfolio/artifacts/clinical-ml-evaluation/" aria-label="Open Clinical ML Model Validation and Governance artifact"/>
+     <div className="artifact-art model-art"><div style={{width:"100%",height:"100%",minHeight:220,display:"grid",placeItems:"center",padding:24,background:"linear-gradient(135deg,#101d36,#24466a)",color:"#eaf2ff",textAlign:"center"}}><div><div style={{fontSize:12,letterSpacing:3,opacity:.75}}>CLINICAL AI · MODEL EVALUATION</div><div style={{fontSize:34,fontWeight:700,margin:"16px 0"}}>0.82 <span style={{fontSize:13,fontWeight:400}}>AUC</span></div><div style={{fontSize:12,opacity:.8}}>VALIDATION · PERFORMANCE · GOVERNANCE</div></div></div></div>
+     <div className="artifact-meta"><span>ARTIFACT 05</span><span>CLINICAL ML · MODEL EVALUATION</span></div>
+     <h3>Clinical ML Model Validation &amp; Governance</h3><p>A research-based evaluation of a clinical discharge-prediction model, examining validation methods, performance metrics, hospital-level differences, data drift, and patient-safety safeguards.</p>
+     <a className="artifact-link" href="/portfolio/artifacts/clinical-ml-evaluation/">Explore Artifact 5 <ArrowUpRight size={14}/></a>
     </article>
    </div>
   </div></section>

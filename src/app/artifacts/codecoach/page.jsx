@@ -85,6 +85,7 @@ export default function CodeCoachPage(){
      <Link href="/artifacts/ml-vs-dl/" onClick={()=>setMenuOpen(false)}>Machine Learning vs. Deep Learning <ArrowUpRight size={13}/></Link>
      <Link href="/artifacts/ai-training-interaction/" onClick={()=>setMenuOpen(false)}>AI Training Interaction <ArrowUpRight size={13}/></Link>
      <Link href="/artifacts/responsible-ai/" onClick={()=>setMenuOpen(false)}>Data Challenge Scenarios <ArrowUpRight size={13}/></Link>
+ <Link href="/artifacts/clinical-ml-evaluation/" onClick={()=>setMenuOpen(false)}>Clinical ML Evaluation <ArrowUpRight size={13}/></Link>
     </div>}
    </div>
    <Link href="/#top">← BACK TO PORTFOLIO</Link>

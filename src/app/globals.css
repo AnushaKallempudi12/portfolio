@@ -4379,3 +4379,45 @@ body:has(.hero) main{background:#102A43!important}
 #contact .contact-link:hover{background:linear-gradient(145deg,#2878A5,#174A73)!important;border-color:#E7C66A!important}
 .footer{border-color:rgba(231,198,106,.20)!important}
 
+
+
+/* Artifact gallery: three cards on the first row and two centered on the second. */
+@media(min-width:901px){
+  .artifacts-section .artifact-grid{
+    display:grid!important;
+    grid-template-columns:repeat(6,minmax(0,1fr))!important;
+    max-width:1180px!important;
+    gap:18px!important;
+  }
+  .artifacts-section .artifact-card{
+    grid-column:span 2!important;
+    min-width:0!important;
+  }
+  .artifacts-section .artifact-card:nth-child(4){
+    grid-column:2 / span 2!important;
+  }
+  .artifacts-section .artifact-card:nth-child(5){
+    grid-column:4 / span 2!important;
+  }
+}
+@media(min-width:761px) and (max-width:900px){
+  .artifacts-section .artifact-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:18px!important;
+  }
+  .artifacts-section .artifact-card:nth-child(5){
+    grid-column:1 / -1!important;
+    width:calc(50% - 9px)!important;
+    justify-self:center!important;
+  }
+}
+@media(max-width:760px){
+  .artifacts-section .artifact-grid{
+    grid-template-columns:1fr!important;
+  }
+  .artifacts-section .artifact-card:nth-child(5){
+    grid-column:auto!important;
+    width:100%!important;
+    justify-self:stretch!important;
+  }
+}

@@ -205,9 +205,9 @@ export default function AITrainingInteractionPage(){
 <section className="detail-section ati-reveal">
     <p className="detail-index">RELEVANCE</p>
     <div className="ati-audience-grid">
-     <article><strong>For AI learners</strong><span>Build a practical mental model of next-token prediction and training-data limits.</span></article>
-     <article><strong>For everyday users</strong><span>Recognize when a fluent response should be checked before acting on it.</span></article>
-     <article><strong>For teams using AI</strong><span>Know when to bring in trusted data, external tools, or qualified expertise.</span></article>
+     <article><strong>For recruiters and hiring managers</strong><span>Shows my ability to question unsupported outputs, recognize uncertainty, and explain when an AI-generated answer needs verification rather than accepting a confident response at face value.</span></article>
+     <article><strong>For technical teams</strong><span>Connects model behavior and training-data limitations to practical decisions about trusted sources, external tools, and human review.</span></article>
+     <article><strong>For AI/ML practice</strong><span>Demonstrates responsible use of language models by distinguishing tasks they can assist with from tasks that require current data, precise computation, or qualified expertise.</span></article>
     </div>
    </section>
 <section className="detail-section ati-reveal">

@@ -4421,3 +4421,15 @@ body:has(.hero) main{background:#102A43!important}
     justify-self:stretch!important;
   }
 }
+
+
+/* CodeCoach live-testing evidence */
+.codecoach-test-evidence{margin-top:26px;padding:22px;background:#f4f7fb;border:1px solid #d9e2ed;border-radius:8px}
+.codecoach-test-evidence .detail-subhead{margin-top:0}
+.codecoach-test-evidence>p{color:#536174;font-size:14px;line-height:1.85}
+.codecoach-test-before-after{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.codecoach-test-before-after article{padding:17px;background:#fff;border:1px solid #dce3eb;border-radius:6px}
+.codecoach-test-before-after article span{display:block;margin-bottom:10px;color:#456b91;font:10px var(--mono);letter-spacing:.08em}
+.codecoach-test-before-after article p{margin:0;color:#26384d;font-size:14px;line-height:1.8}
+.codecoach-test-evidence .codecoach-evidence-note{margin-bottom:0;padding-top:12px;border-top:1px solid #d9e2ed;font-size:12px;color:#6b7788}
+@media(max-width:700px){.codecoach-test-before-after{grid-template-columns:1fr}.codecoach-test-evidence{padding:16px}}

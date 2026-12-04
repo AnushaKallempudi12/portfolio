@@ -4433,3 +4433,10 @@ body:has(.hero) main{background:#102A43!important}
 .codecoach-test-before-after article p{margin:0;color:#26384d;font-size:14px;line-height:1.8}
 .codecoach-test-evidence .codecoach-evidence-note{margin-bottom:0;padding-top:12px;border-top:1px solid #d9e2ed;font-size:12px;color:#6b7788}
 @media(max-width:700px){.codecoach-test-before-after{grid-template-columns:1fr}.codecoach-test-evidence{padding:16px}}
+
+
+/* Artifact 5 hero topic labels use the same pearl-cream text colour as Artifact 4. */
+.clinical-ml-page .detail-hero .detail-tags span{
+  color:#F7F4EC!important;
+  -webkit-text-fill-color:#F7F4EC!important;
+}

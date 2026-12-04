@@ -4440,3 +4440,9 @@ body:has(.hero) main{background:#102A43!important}
   color:#F7F4EC!important;
   -webkit-text-fill-color:#F7F4EC!important;
 }
+
+
+/* Artifact 5 references: stack all three sources in a single column. */
+.clinical-ml-page .detail-reference-grid{
+  grid-template-columns:minmax(0,1fr);
+}
